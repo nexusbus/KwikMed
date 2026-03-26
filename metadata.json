@@ -1,0 +1,8 @@
+{
+  "name": "KwikMed Angola",
+  "description": "Plataforma moderna de gestão clínica para Angola, com rastreamento de exames em tempo real, receitas digitais e alertas SMS automáticos.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
